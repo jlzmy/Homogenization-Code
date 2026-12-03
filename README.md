@@ -1,6 +1,6 @@
 # Homogenization-Code
 Submitted to Geophysical Research Letters
-This repository contains the homogenization code used in the study:
+> This repository contains the homogenization code used in the study:
 
 > **Apparent wind stilling reversal in China linked to inhomogeneities revealed by sub-daily observations**
 
